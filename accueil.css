@@ -1,0 +1,22 @@
+/* Charte de « Gilou range tout » V2 : fond du Quai, titre, carte et bouton principal. */
+@font-face { font-family: 'Bricolage'; src: url('bricolage.woff2') format('woff2'); font-weight: 200 800; font-stretch: 75% 100%; }
+
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; background: #1192a8; }
+body { font: 500 clamp(13px, 0.56vw + 0.9vh, 30px)/1.4 'Bricolage', sans-serif; color: #18233f; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+button, input { font: inherit; color: inherit; }
+:focus { outline: none; }
+:focus-visible { outline: 0.22em solid #18233f; outline-offset: 0.2em; }
+
+.gate { display: grid; place-content: center; justify-items: center; gap: 3em; height: 100%; padding: 2em; }
+.title { font-weight: 800; font-stretch: 75%; font-size: min(11vw, 17vh); line-height: 0.9; white-space: nowrap; letter-spacing: -0.012em; color: #fff; text-shadow: 0 0.035em 0 #18233f, 0 0.07em 0 #18233f; }
+.card { display: grid; gap: 1em; width: min(92vw, 27em); padding: 1.7em 1.8em 1.8em; border-radius: 0.7em; background: #f3f6fb; }
+.card__title { font-weight: 800; font-stretch: 78%; font-size: 2.3em; line-height: 1; letter-spacing: -0.02em; }
+.card__steps { display: grid; gap: 0.5em; padding-left: 1.3em; font-weight: 600; font-size: 1.1em; }
+.card__input { width: 100%; padding: 0.6em 0.8em; border: 0.15em solid #aeb8cc; border-radius: 0.5em; background: #fff; font-size: max(1.12em, 16px); user-select: text; -webkit-user-select: text; }
+.card__message { color: #55607c; }
+.card__message--error { color: #a3330e; font-weight: 650; }
+.button { padding: 0.8em 1em 0.88em; border: 0; border-radius: 0.5em; background: #ffc928; font-size: 1.3em; font-weight: 700; cursor: pointer; box-shadow: 0 0.2em 0 #d99a00; }
+.button:active { transform: translateY(0.2em); box-shadow: none; }
+.button:disabled { color: #8a94ab; background: #e2e8f2; box-shadow: none; }

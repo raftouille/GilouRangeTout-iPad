@@ -1,0 +1,15 @@
+{
+  "name": "Gilou range tout",
+  "short_name": "Gilou range",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1192a8",
+  "theme_color": "#1192a8",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Gilou range tout">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Gilou range tout</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone-192.png">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="stylesheet" href="accueil.css">
+</head>
+<body>
+  <main class="gate" id="gate" hidden>
+    <h1 class="title">Gilou range tout</h1>
+    <section class="card" id="install" hidden>
+      <h2 class="card__title">Installe le jeu</h2>
+      <ol class="card__steps">
+        <li>Touche le bouton Partager de Safari.</li>
+        <li>Choisis « Sur l’écran d’accueil ».</li>
+        <li>Ouvre le jeu avec sa nouvelle icône.</li>
+      </ol>
+    </section>
+    <form class="card" id="form" hidden>
+      <h2 class="card__title">Mot de passe</h2>
+      <input class="card__input" id="password" type="password" autocomplete="current-password" aria-label="Mot de passe" required>
+      <button class="button" id="open">Ouvrir le jeu</button>
+      <p class="card__message" id="message" role="status">Il n’est demandé qu’une fois sur cet appareil.</p>
+    </form>
+  </main>
+  <script src="coffre.js"></script>
+  <script src="accueil.js"></script>
+</body>
+</html>
